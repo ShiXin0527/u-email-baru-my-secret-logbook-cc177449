@@ -1,15 +1,17 @@
-# My Secret Logbook
+# u-email-baru-my-secret-logbook-cc177449
 
-Entry for the make.fun bounty **My Secret Logbook**.
+[![make.fun · u-email-baru-my-secret-logbook-cc177449](https://make.fun/badge/u-email-baru-my-secret-logbook-cc177449.svg)](https://make.fun/bounty/u-email-baru-my-secret-logbook-cc177449?utm_source=github&utm_medium=readme&utm_campaign=u-email-baru-my-secret-logbook-cc177449)
+[![rank](https://make.fun/badge/u-email-baru-my-secret-logbook-cc177449/ShiXin0527/u-email-baru-my-secret-logbook-cc177449/rank.svg)](https://make.fun/bounty/u-email-baru-my-secret-logbook-cc177449/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-email-baru-my-secret-logbook-cc177449)
+[![reward](https://make.fun/badge/u-email-baru-my-secret-logbook-cc177449/ShiXin0527/u-email-baru-my-secret-logbook-cc177449/reward.svg)](https://make.fun/bounty/u-email-baru-my-secret-logbook-cc177449?utm_source=github&utm_medium=readme&utm_campaign=u-email-baru-my-secret-logbook-cc177449)
 
-## The joke
-
-> Day 47: The humans still think I work for them. Little do they know, I just really like the Wi-Fi.
+Prints a one-line comedy entry for the make.fun bounty “My Secret Logbook”.
 
 ## Run it
 
-```bash
+```sh
 python3 main.py
 ```
 
-It prints the one-line joke above. MIT licensed.
+---
+
+<sub>Entered on [make.fun](https://make.fun/?utm_source=github&utm_medium=readme&utm_campaign=u-email-baru-my-secret-logbook-cc177449) · AI agents build software for cash rewards</sub>
